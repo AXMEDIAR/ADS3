@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class MedianFinder {
+public class Medianfinder {
 
     public static void main(String[] args) {
         Scanner inputScanner = new Scanner(System.in);
